@@ -8,12 +8,14 @@ Accept: application/json
 GET {{FirstAPI_HostAddress}}/api/books
 Accept: application/json
 
+###
+GET {{FirstAPI_HostAddress}}/api/books/1
+Accept: application/json
 
 ###
 POST {{FirstAPI_HostAddress}}/api/books
 Content-Type: application/json
 {
-  "id": 6,
   "title": "hey man",
   "author": "alen",
   "yearPublished": 2024
@@ -23,11 +25,10 @@ Content-Type: application/json
 PUT {{FirstAPI_HostAddress}}/api/books/1
 Content-Type: application/json
 {
-  "id": 100,
   "title": "we updated!!",
   "author": "joe",
   "yearPublished": 1222
 }
 
 ###
-DELETE {{FirstAPI_HostAddress}}/api/books/1
+DELETE {{FirstAPI_HostAddress}}/api/books/2
